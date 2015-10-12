@@ -60,3 +60,132 @@ Specifies that the font of the cell must be underlined. This property accepts an
 
 A Boolean that specifies whether the font of the cell is strikeout.
 
+#### `align` or `alignment`
+
+Specifies the alignment of the cell. This property accepts any of the following strings:
+
+* `default`
+* `left`
+* `center`
+* `right`
+* `justify`
+
+#### `valign` or `verticalAlignment`
+
+Specifies the vertical alignment of the cell. This property accepts any of the following strings:
+
+* `top`
+* `center`
+* `bottom`
+* `justify`
+
+#### `fill`
+
+Specifies the fill style of the cell. This property accepts any of the following strings:
+
+* `none`
+* `solid`
+* `fine dots`
+* `alt bars`
+* `sparse dots`
+* `thick horizontal bars`
+* `thick vertical bars`
+* `thick backward diagonal`
+* `thick forward diagonal`
+* `bit spots`
+* `bricks`
+* `thin horizontal bands`
+* `thin vertical bands`
+* `thin backward diagonal`
+* `thin forward diagonal`
+* `squares`
+* `diamonds`
+* `less dots`
+* `least dots`
+
+#### `border`
+
+Specifies the border style of the cell. This property accepts any of the following strings:
+
+* `none`
+* `thin`
+* `medium`
+* `dashed`
+* `hair`
+* `thick`
+* `double`
+* `dotted`
+* `medium dashed`
+* `dash dot`
+* `medium dash dot`
+* `dash dot dot`
+* `medium dash dot dot`
+* `slanted dash dot`
+
+#### `fontColor`, `foreColor` or `textColor`
+
+Specifies the font color of the cell. This property accepts any of the following strings:
+
+* `black`
+* `brown`
+* `olive green`
+* `dark green`
+* `dark teal`
+* `dark blue`
+* `indigo`
+* `80%`
+* `orange`
+* `dark yellow`
+* `green`
+* `teal`
+* `blue`
+* `blue grey`
+* `50%`
+* `red`
+* `light orange`
+* `lime`
+* `sea green`
+* `aqua`
+* `light blue`
+* `violet`
+* `40%`
+* `pink`
+* `gold`
+* `yellow`
+* `bright green`
+* `turquoise`
+* `dark red`
+* `sky blue`
+* `plum`
+* `25%`
+* `rose`
+* `light yellow`
+* `light green`
+* `light turquoise`
+* `pale blue`
+* `lavender`
+* `white`
+* `cornflower blue`
+* `lemon chiffon`
+* `maroon`
+* `orchid`
+* `coral`
+* `royal blue`
+* `light cornflower blue`
+* `tan`
+
+#### `color` or `backColor`
+
+Specifies the background color of the cell. Note that for this color to appear, a `fill` other than `none` must be specified, e.g. `solid`. This property accepts the same values as the `fontColor` property.
+
+#### `height` and `width`
+
+The `height` and `width` properties specified the row height and column width. Note that these properties put on a single cell, but apply to the full row or column. When multiple cells in a row have a height specified, or multiple cells in a column had a width specified, the largest value is used.
+
+#### `span`, `colspan` or `columnSpan`
+
+Specifies the number of columns the cell must span.
+
+#### `vspan`, `rowspan` or `rowSpan`
+
+Specifies the number of rows the cell must span.
