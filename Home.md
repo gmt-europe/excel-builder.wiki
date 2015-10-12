@@ -22,6 +22,27 @@ The effect of putting in the value directly is the same as when an object was sp
 
 Excel Builder uses a relaxed JSON parser. Normally, object keys are required to be specified as a string and only the double quote can be used as a string delimiter. The JSON parser used by Excel Builder relaxes these rules and accept the format used in this document.
 
+An example with a few properties specified is:
+
+```js
+{
+    a1: {
+        value: 'Green font color in bold',
+        bold: true,
+        fontColor: green
+    },
+    a2: {
+        value: 'Red background',
+        fill: solid,
+        color: red
+    }
+}
+```
+
+When the above document is run through the Excel Builder application, you get the following output:
+
+![sample output](http://i.imgur.com/6QzM18D.png)
+
 # Supported properties
 
 Besides the `value` property, Excel Builder supports many other properties. The supported properties are:
